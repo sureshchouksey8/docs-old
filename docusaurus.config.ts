@@ -29,6 +29,8 @@ const config: Config = {
           path: 'docs',
           routeBasePath: 'docs',
           sidebarPath: './sidebars.ts',
+          editUrl: ({ docPath }: { docPath: string }) =>
+            `https://github.com/tscircuit/docs-old/edit/main/docs/${docPath}`,
         },
         blog: {
           showReadingTime: true,
@@ -55,6 +57,8 @@ const config: Config = {
         path: 'api-reference',
         routeBasePath: 'api-reference',
         sidebarPath: './sidebars.ts',
+        editUrl: ({ docPath }: { docPath: string }) =>
+          `https://github.com/tscircuit/docs-old/edit/main/api-reference/${docPath}`,
       },
     ],
   ],
@@ -109,13 +113,13 @@ const config: Config = {
           docsPluginId: 'api'
         },
         {
-          href: 'mailto:contact@tscircuit.com',
-          label: 'Support',
+          href: 'https://tscircuit.com/editor',
+          label: 'Try Online',
           position: 'right',
         },
         {
-          href: 'https://tscircuit.com/trending',
-          label: 'Find Packages',
+          href: 'https://discord.com/invite/V7FGE5ZCbA',
+          label: 'Discord',
           position: 'right',
         },
         {
